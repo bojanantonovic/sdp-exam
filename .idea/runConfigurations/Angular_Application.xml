@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Angular Application" type="JavascriptDebugType" uri="http://localhost:4200" useFirstLineBreakpoints="true">
+    <method v="2">
+      <option name="NpmBeforeRunTask" enabled="false" />
+    </method>
+  </configuration>
+</component>
